@@ -1,16 +1,16 @@
 body {
   margin: 0;
   font-family: 'Segoe UI', sans-serif;
-  background-color: #0033cc; /* Deep blue background */
+  background-color: #0033cc; /* Blue background */
   color: white;
 }
 
 header {
-  background-color: transparent;
-  padding: 20px;
-  position: absolute;
+  position: fixed;
   top: 0;
   right: 0;
+  padding: 20px;
+  z-index: 1000;
 }
 
 nav ul {
@@ -30,7 +30,7 @@ nav a {
 
 .intro-banner {
   background-color: #ff3333; /* Red highlight */
-  padding: 80px 20px;
+  padding: 100px 20px 60px;
   text-align: center;
   font-size: 24px;
   font-weight: bold;
